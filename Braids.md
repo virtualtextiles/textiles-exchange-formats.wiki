@@ -1,6 +1,15 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<TexMind-XML>
+# Formats for braided structures definition
+## Format for **tubular** braids
+
+The current TexMind format for Tubular braids begins with the standard xml tag:
+`<?xml version="1.0" encoding="UTF-8"?> `
+
+The main data is stored in a node  <TexMind-XML>
+`<TexMind-XML>`
+
+The
   <GuiColours colour1="255;255;255;255;" colour2="0;255;0;255;"/>
+
   <Machine Occupation_Slots_per_OneCarrier="2" NrSlotsperHG="4" NrGears="8" IsFancyBraid="" Floating_L_per_HG="2:2:">
     <Track_1 YarnTypeIndex="1;1;1;1;1;1;1;1;"/>
     <Track_0 YarnTypeIndex="1;1;1;1;1;1;1;1;"/>
