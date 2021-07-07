@@ -12,8 +12,8 @@ and contains information saved based on the last usage and **not **really requir
 * definition of the machine: 
 `  <Machine Occupation_Slots_per_OneCarrier="2" NrSlotsperHG="4" NrGears="8" IsFancyBraid="" Floating_L_per_HG="2:2:">`
 * and **IMPORTANT **information for the structure as the yarn type index in each carriers, starting from 1:
-`   ** <Track_1 YarnTypeIndex="1;1;1;1;1;1;1;1;"/>**`
-`   ** <Track_0 YarnTypeIndex="1;1;1;1;1;1;1;1;"/>**`
+`   <Track_1 YarnTypeIndex="1;1;1;1;1;1;1;1;"/>`
+`   <Track_0 YarnTypeIndex="1;1;1;1;1;1;1;1;"/>`
   </Machine>
 
 * and main parameters of the braided structure, where the **BOLD **values are important, and the remaining are saved for convinience after setting the data 
