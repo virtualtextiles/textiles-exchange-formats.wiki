@@ -23,3 +23,5 @@ and contains information saved based on the last usage and **not **really requir
     `<Type>StandardBraid</Type>`
   `</Document>`
   `</TexMind-XML>`
+
+For multifilament simulations a separated block <YarnData> is used, where the yarn parameters are stored as the described in the yarn section
